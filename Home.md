@@ -2,4 +2,4 @@
 
 *  SQL problems
   * Basic Select [Problem](https://www.hackerrank.com/challenges/select-by-id/problem) | [Solution](https://github.com/kartikkudada/HackerrankPractice/blob/main/basic_select.sql)
-  * Aggregation [Weather Observation Station 16 Problem](https://www.hackerrank.com/challenges/weather-observation-station-16/problem)
+  * Aggregation [Weather Observation Station 16 Problem](https://www.hackerrank.com/challenges/weather-observation-station-16/problem) | [Solution](https://github.com/kartikkudada/HackerrankPractice/blob/main/WeatherObservationStation16)
