@@ -8,6 +8,6 @@
    * Aggregation [Top Earners](https://www.hackerrank.com/challenges/earnings-of-employees/problem)
 
    * Basic Join [Contest Leaderboard](https://www.hackerrank.com/challenges/contest-leaderboard/problem) | [Solution](https://github.com/kartikkudada/HackerrankPractice/blob/main/ContestLeaderboard.sql)
-   * The Report [The Report] (https://www.hackerrank.com/challenges/the-report/problem)
+   * The Report (https://www.hackerrank.com/challenges/the-report/problem)
 
 
